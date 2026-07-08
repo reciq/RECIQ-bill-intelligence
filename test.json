@@ -1,0 +1,1002 @@
+[
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_1905.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_1905.json",
+    "tokens": 1564
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0874.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0874.json",
+    "tokens": 1494
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_1994.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_1994.json",
+    "tokens": 1530
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fruit_vegetable_5352.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fruit_vegetable_5352.json",
+    "tokens": 1453
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_4933.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_4933.json",
+    "tokens": 1426
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_7017.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_7017.json",
+    "tokens": 1506
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_2411.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_2411.json",
+    "tokens": 1533
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_6012.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_6012.json",
+    "tokens": 1458
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_5218.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_5218.json",
+    "tokens": 1471
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_2119.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_2119.json",
+    "tokens": 1644
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fruit_vegetable_4757.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fruit_vegetable_4757.json",
+    "tokens": 1552
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0914.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0914.json",
+    "tokens": 1446
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_6675.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_6675.json",
+    "tokens": 1695
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_4237.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_4237.json",
+    "tokens": 1424
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_1023.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_1023.json",
+    "tokens": 1481
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_1719.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_1719.json",
+    "tokens": 1513
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/electronics_4564.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/electronics_4564.json",
+    "tokens": 1732
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_3607.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_3607.json",
+    "tokens": 1642
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_6094.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_6094.json",
+    "tokens": 1694
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_6423.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_6423.json",
+    "tokens": 1448
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_1288.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_1288.json",
+    "tokens": 1559
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_2741.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_2741.json",
+    "tokens": 1471
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_1331.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_1331.json",
+    "tokens": 1538
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0237.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0237.json",
+    "tokens": 1526
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_1675.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_1675.json",
+    "tokens": 1494
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_1799.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_1799.json",
+    "tokens": 1467
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_6399.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_6399.json",
+    "tokens": 1462
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0338.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0338.json",
+    "tokens": 1440
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/electronics_5336.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/electronics_5336.json",
+    "tokens": 1713
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0910.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0910.json",
+    "tokens": 1506
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_2218.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_2218.json",
+    "tokens": 1479
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/electronics_4291.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/electronics_4291.json",
+    "tokens": 1715
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0619.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0619.json",
+    "tokens": 1438
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_1484.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_1484.json",
+    "tokens": 1527
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_7022.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_7022.json",
+    "tokens": 1518
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_4421.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_4421.json",
+    "tokens": 1544
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_2695.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_2695.json",
+    "tokens": 1454
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0827.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0827.json",
+    "tokens": 1475
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_5460.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_5460.json",
+    "tokens": 1427
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0418.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0418.json",
+    "tokens": 1480
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_5774.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_5774.json",
+    "tokens": 1655
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_3190.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_3190.json",
+    "tokens": 1451
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_2748.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_2748.json",
+    "tokens": 1708
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/electronics_3756.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/electronics_3756.json",
+    "tokens": 1755
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_1427.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_1427.json",
+    "tokens": 1512
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_5515.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_5515.json",
+    "tokens": 1508
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_1464.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_1464.json",
+    "tokens": 1462
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_6827.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_6827.json",
+    "tokens": 1526
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0447.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0447.json",
+    "tokens": 1468
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_1305.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_1305.json",
+    "tokens": 1581
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_3848.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_3848.json",
+    "tokens": 1637
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/electronics_1862.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/electronics_1862.json",
+    "tokens": 1674
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/electronics_6177.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/electronics_6177.json",
+    "tokens": 1573
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0878.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0878.json",
+    "tokens": 1499
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_3610.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_3610.json",
+    "tokens": 1526
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fruit_vegetable_1877.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fruit_vegetable_1877.json",
+    "tokens": 1502
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_1933.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_1933.json",
+    "tokens": 1464
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_5610.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_5610.json",
+    "tokens": 1563
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/electronics_7032.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/electronics_7032.json",
+    "tokens": 1505
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0305.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0305.json",
+    "tokens": 1409
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_2768.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_2768.json",
+    "tokens": 1454
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_1357.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_1357.json",
+    "tokens": 1589
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_3707.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_3707.json",
+    "tokens": 1552
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0826.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0826.json",
+    "tokens": 1494
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_2705.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_2705.json",
+    "tokens": 1678
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0931.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0931.json",
+    "tokens": 1499
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/electronics_4385.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/electronics_4385.json",
+    "tokens": 1671
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/electronics_2134.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/electronics_2134.json",
+    "tokens": 1460
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_2037.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_2037.json",
+    "tokens": 1621
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_6279.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_6279.json",
+    "tokens": 1502
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_3480.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_3480.json",
+    "tokens": 1491
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_4394.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_4394.json",
+    "tokens": 1498
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_1960.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_1960.json",
+    "tokens": 1532
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_2471.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_2471.json",
+    "tokens": 1532
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_5577.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_5577.json",
+    "tokens": 1491
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_5081.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_5081.json",
+    "tokens": 1402
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_6886.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_6886.json",
+    "tokens": 1467
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_6738.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_6738.json",
+    "tokens": 1446
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_4009.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_4009.json",
+    "tokens": 1474
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_3959.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_3959.json",
+    "tokens": 1459
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_3317.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_3317.json",
+    "tokens": 1516
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0667.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0667.json",
+    "tokens": 1457
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_5421.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_5421.json",
+    "tokens": 1589
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0494.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0494.json",
+    "tokens": 1471
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_6431.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_6431.json",
+    "tokens": 1446
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0165.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0165.json",
+    "tokens": 1689
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_0948.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_0948.json",
+    "tokens": 1718
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_3404.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_3404.json",
+    "tokens": 1498
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_6141.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_6141.json",
+    "tokens": 1502
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_2517.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_2517.json",
+    "tokens": 1470
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/movie_cafe_3187.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/movie_cafe_3187.json",
+    "tokens": 1504
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_1403.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_1403.json",
+    "tokens": 1597
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_6518.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_6518.json",
+    "tokens": 1559
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_2223.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_2223.json",
+    "tokens": 1560
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0799.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0799.json",
+    "tokens": 1457
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_2835.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_2835.json",
+    "tokens": 1492
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_2667.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_2667.json",
+    "tokens": 1536
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_6320.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_6320.json",
+    "tokens": 1581
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_3491.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_3491.json",
+    "tokens": 1689
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_1873.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_1873.json",
+    "tokens": 1501
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_4738.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_4738.json",
+    "tokens": 1543
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_6026.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_6026.json",
+    "tokens": 1469
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_3288.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_3288.json",
+    "tokens": 1486
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0374.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0374.json",
+    "tokens": 1521
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_6273.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_6273.json",
+    "tokens": 1626
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_1913.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_1913.json",
+    "tokens": 1745
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/electronics_1817.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/electronics_1817.json",
+    "tokens": 1726
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/movie_cafe_2545.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/movie_cafe_2545.json",
+    "tokens": 1448
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0236.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0236.json",
+    "tokens": 1502
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_6248.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_6248.json",
+    "tokens": 1477
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/movie_cafe_6543.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/movie_cafe_6543.json",
+    "tokens": 1471
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_6232.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_6232.json",
+    "tokens": 1506
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_0880.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_0880.json",
+    "tokens": 1507
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_6992.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_6992.json",
+    "tokens": 1813
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0557.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0557.json",
+    "tokens": 1444
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_2464.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_2464.json",
+    "tokens": 1644
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_1384.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_1384.json",
+    "tokens": 1557
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_5459.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_5459.json",
+    "tokens": 1525
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_4458.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_4458.json",
+    "tokens": 1681
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_3750.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_3750.json",
+    "tokens": 1409
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/electronics_6346.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/electronics_6346.json",
+    "tokens": 1758
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_2314.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_2314.json",
+    "tokens": 1481
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_5316.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_5316.json",
+    "tokens": 1365
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/electronics_3353.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/electronics_3353.json",
+    "tokens": 1722
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_2396.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_2396.json",
+    "tokens": 1455
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/movie_cafe_6501.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/movie_cafe_6501.json",
+    "tokens": 1448
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_3702.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_3702.json",
+    "tokens": 1433
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_6781.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_6781.json",
+    "tokens": 1526
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0666.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0666.json",
+    "tokens": 1428
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_2053.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_2053.json",
+    "tokens": 1547
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fruit_vegetable_5784.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fruit_vegetable_5784.json",
+    "tokens": 1509
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/electronics_1490.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/electronics_1490.json",
+    "tokens": 1606
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_4820.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_4820.json",
+    "tokens": 1465
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_1941.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_1941.json",
+    "tokens": 1501
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fruit_vegetable_1652.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fruit_vegetable_1652.json",
+    "tokens": 1535
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_5659.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_5659.json",
+    "tokens": 1458
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_5684.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_5684.json",
+    "tokens": 1615
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0351.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0351.json",
+    "tokens": 1435
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_1783.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_1783.json",
+    "tokens": 1442
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_4721.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_4721.json",
+    "tokens": 1477
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_5281.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_5281.json",
+    "tokens": 1426
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/movie_cafe_5121.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/movie_cafe_5121.json",
+    "tokens": 1513
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/electronics_2180.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/electronics_2180.json",
+    "tokens": 1719
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_3438.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_3438.json",
+    "tokens": 1474
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_3568.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_3568.json",
+    "tokens": 1463
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_4029.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_4029.json",
+    "tokens": 1663
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_3555.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_3555.json",
+    "tokens": 1470
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_0893.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_0893.json",
+    "tokens": 1727
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_2865.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_2865.json",
+    "tokens": 1517
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/movie_cafe_5744.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/movie_cafe_5744.json",
+    "tokens": 1440
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_4110.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_4110.json",
+    "tokens": 1490
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_4236.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_4236.json",
+    "tokens": 1443
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fruit_vegetable_2385.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fruit_vegetable_2385.json",
+    "tokens": 1519
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_6729.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_6729.json",
+    "tokens": 1486
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_4597.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_4597.json",
+    "tokens": 1443
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_3984.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_3984.json",
+    "tokens": 1748
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/movie_cafe_6498.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/movie_cafe_6498.json",
+    "tokens": 1462
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_1597.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_1597.json",
+    "tokens": 1658
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_2908.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_2908.json",
+    "tokens": 1728
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/electronics_2479.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/electronics_2479.json",
+    "tokens": 1682
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_4864.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_4864.json",
+    "tokens": 1601
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0812.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0812.json",
+    "tokens": 1466
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0317.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0317.json",
+    "tokens": 1410
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_3019.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_3019.json",
+    "tokens": 1589
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_3254.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_3254.json",
+    "tokens": 1526
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0842.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0842.json",
+    "tokens": 1746
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_2483.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_2483.json",
+    "tokens": 1730
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_1854.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_1854.json",
+    "tokens": 1515
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0380.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0380.json",
+    "tokens": 1413
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0267.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0267.json",
+    "tokens": 1507
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_3936.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_3936.json",
+    "tokens": 1635
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/electronics_6178.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/electronics_6178.json",
+    "tokens": 1585
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_5599.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_5599.json",
+    "tokens": 1480
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_3380.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_3380.json",
+    "tokens": 1648
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_3000.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_3000.json",
+    "tokens": 1516
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_6396.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_6396.json",
+    "tokens": 1750
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/receipt_0776.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/receipt_0776.json",
+    "tokens": 1505
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_6035.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_6035.json",
+    "tokens": 1489
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_5606.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_5606.json",
+    "tokens": 1472
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/pharmacy_6348.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/pharmacy_6348.json",
+    "tokens": 1645
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_1537.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_1537.json",
+    "tokens": 1429
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_0964.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_0964.json",
+    "tokens": 1442
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_5245.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_5245.json",
+    "tokens": 1521
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_3074.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_3074.json",
+    "tokens": 1542
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_3605.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_3605.json",
+    "tokens": 1478
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_5273.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_5273.json",
+    "tokens": 1568
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_3208.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_3208.json",
+    "tokens": 1586
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_2028.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_2028.json",
+    "tokens": 1551
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_6551.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_6551.json",
+    "tokens": 1363
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_6264.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_6264.json",
+    "tokens": 1593
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/electronics_3802.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/electronics_3802.json",
+    "tokens": 1475
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_6767.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_6767.json",
+    "tokens": 1617
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/movie_cafe_6068.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/movie_cafe_6068.json",
+    "tokens": 1451
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/textiles_apparel_3347.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/textiles_apparel_3347.json",
+    "tokens": 1539
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/restaurants_4776.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/restaurants_4776.json",
+    "tokens": 1438
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/electronics_4610.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/electronics_4610.json",
+    "tokens": 1735
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_2264.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_2264.json",
+    "tokens": 1510
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/fuel_1101.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/fuel_1101.json",
+    "tokens": 1451
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/grocery_supermarket_1425.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/grocery_supermarket_1425.json",
+    "tokens": 1661
+  },
+  {
+    "image": "/data/RECIQ_Bill_Intelligence/dataset/images/sweets_snacks_6622.png",
+    "json": "/data/RECIQ_Bill_Intelligence/phase1/canonical_json/sweets_snacks_6622.json",
+    "tokens": 1491
+  }
+]

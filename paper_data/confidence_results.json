@@ -1,0 +1,71 @@
+{
+  "table_t5": [
+    {
+      "threshold": 0.1,
+      "precision": 0.8312,
+      "coverage": 0.0999,
+      "n_confident": 2373,
+      "abstained": 21380
+    },
+    {
+      "threshold": 0.2,
+      "precision": 0.8329,
+      "coverage": 0.0891,
+      "n_confident": 2116,
+      "abstained": 21637
+    },
+    {
+      "threshold": 0.3,
+      "precision": 0.8327,
+      "coverage": 0.0829,
+      "n_confident": 1969,
+      "abstained": 21784
+    },
+    {
+      "threshold": 0.4,
+      "precision": 0.8329,
+      "coverage": 0.0781,
+      "n_confident": 1855,
+      "abstained": 21898
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.8333,
+      "coverage": 0.0751,
+      "n_confident": 1784,
+      "abstained": 21969
+    },
+    {
+      "threshold": 0.6,
+      "precision": 0.8343,
+      "coverage": 0.0715,
+      "n_confident": 1698,
+      "abstained": 22055
+    },
+    {
+      "threshold": 0.7,
+      "precision": 0.8339,
+      "coverage": 0.0686,
+      "n_confident": 1629,
+      "abstained": 22124
+    },
+    {
+      "threshold": 0.8,
+      "precision": 0.8327,
+      "coverage": 0.0642,
+      "n_confident": 1524,
+      "abstained": 22229
+    },
+    {
+      "threshold": 0.9,
+      "precision": 0.8322,
+      "coverage": 0.06,
+      "n_confident": 1426,
+      "abstained": 22327
+    }
+  ],
+  "baseline_precision": 0.8214,
+  "total_fields": 23753,
+  "n_test_samples": 200,
+  "confidence_head_auc": 0.9911762214913913
+}

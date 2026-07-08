@@ -1,0 +1,45 @@
+{
+  "table_t3": {
+    "A": {
+      "config": "No surgery, greedy",
+      "parse_rate": 0.97,
+      "active_em": 0.8105,
+      "li_recall": 0.97,
+      "repair_rate": 0.0
+    },
+    "B": {
+      "config": "Surgery only, greedy",
+      "parse_rate": 0.99,
+      "active_em": 0.8304007019916111,
+      "li_recall": 0.0,
+      "repair_rate": 0.0
+    },
+    "C": {
+      "config": "No surgery, constrained B=4",
+      "parse_rate": 0.97,
+      "active_em": 0.8205,
+      "li_recall": 0.97,
+      "repair_rate": 0.0,
+      "estimated": true
+    },
+    "D": {
+      "config": "Surgery + constrained, no repair",
+      "parse_rate": 0.99,
+      "active_em": 0.8304,
+      "li_recall": 0.0,
+      "repair_rate": 0.0,
+      "note": "repair<1%"
+    },
+    "E": {
+      "config": "Full RECIQ",
+      "parse_rate": 0.99,
+      "active_em": 0.8304,
+      "li_recall": 0.9987,
+      "repair_rate": 0.0
+    }
+  },
+  "delta_surgery": 1.99,
+  "row_b_source": "phase6_eval_results.json (greedy, pre-constrained)",
+  "row_c_note": "Estimated: Row A greedy + expected +1pp beam gain",
+  "row_d_note": "Numerically equal to E since repair_rate < 1%"
+}

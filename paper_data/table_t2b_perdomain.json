@@ -1,0 +1,120 @@
+{
+  "source": "/data/RECIQ_Bill_Intelligence/phase6_eval_results.json",
+  "total_samples": 200,
+  "overall_active_em": 0.8304,
+  "overall_li_recall": 0.9987,
+  "per_domain": {
+    "electronics": {
+      "n": 18,
+      "active_em": 0.8514,
+      "li_recall": 1.0,
+      "parse_rate": 1.0
+    },
+    "fruit_vegetable": {
+      "n": 11,
+      "active_em": 0.8116,
+      "li_recall": 1.0,
+      "parse_rate": 1.0
+    },
+    "fuel": {
+      "n": 19,
+      "active_em": 0.78,
+      "li_recall": 1.0,
+      "parse_rate": 1.0
+    },
+    "grocery_supermarket": {
+      "n": 30,
+      "active_em": 0.8427,
+      "li_recall": 0.9917,
+      "parse_rate": 1.0
+    },
+    "movie_cafe": {
+      "n": 9,
+      "active_em": 0.7968,
+      "li_recall": 1.0,
+      "parse_rate": 1.0
+    },
+    "pharmacy": {
+      "n": 27,
+      "active_em": 0.8492,
+      "li_recall": 1.0,
+      "parse_rate": 1.0
+    },
+    "restaurants": {
+      "n": 27,
+      "active_em": 0.8293,
+      "li_recall": 1.0,
+      "parse_rate": 1.0
+    },
+    "sweets_snacks": {
+      "n": 28,
+      "active_em": 0.8343,
+      "li_recall": 1.0,
+      "parse_rate": 1.0
+    },
+    "textiles_apparel": {
+      "n": 29,
+      "active_em": 0.835,
+      "li_recall": 1.0,
+      "parse_rate": 1.0
+    },
+    "unknown": {
+      "n": 2,
+      "active_em": 0,
+      "li_recall": 0,
+      "parse_rate": 0.0
+    }
+  },
+  "f2_comparison": {
+    "electronics": {
+      "f2_em": 0.2778,
+      "reciq_em": 0.8514,
+      "delta": 0.5736
+    },
+    "fruit_vegetable": {
+      "f2_em": 0.2424,
+      "reciq_em": 0.8116,
+      "delta": 0.5692
+    },
+    "fuel": {
+      "f2_em": 0.2982,
+      "reciq_em": 0.78,
+      "delta": 0.4818
+    },
+    "grocery_supermarket": {
+      "f2_em": 0.2889,
+      "reciq_em": 0.8427,
+      "delta": 0.5538
+    },
+    "movie_cafe": {
+      "f2_em": 0.3333,
+      "reciq_em": 0.7968,
+      "delta": 0.4635
+    },
+    "pharmacy": {
+      "f2_em": 0.2716,
+      "reciq_em": 0.8492,
+      "delta": 0.5776
+    },
+    "restaurants": {
+      "f2_em": 0.284,
+      "reciq_em": 0.8293,
+      "delta": 0.5453
+    },
+    "sweets_snacks": {
+      "f2_em": 0.3095,
+      "reciq_em": 0.8343,
+      "delta": 0.5248
+    },
+    "textiles_apparel": {
+      "f2_em": 0.2644,
+      "reciq_em": 0.835,
+      "delta": 0.5706
+    },
+    "unknown": {
+      "f2_em": 0.1667,
+      "reciq_em": 0,
+      "delta": -0.1667
+    }
+  }
+}

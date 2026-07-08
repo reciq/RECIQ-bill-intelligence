@@ -1,0 +1,271 @@
+{
+  "invoice_json": {
+    "merchant_name": "Saravana Bhavan",
+    "sub_total": 1170.0,
+    "cgst_2_5_percent": 30.71,
+    "sgst_2_5_percent": 30.71,
+    "service_charge_5_percent": 58.5,
+    "grand_total": 1289.92,
+    "line_items": [
+      {
+        "item_name": "South Indian Meals",
+        "price": 180.0,
+        "quantity": 2,
+        "amount": 360.0
+      },
+      {
+        "item_name": "Ghee Roast Dosa",
+        "price": 110.0,
+        "quantity": 1,
+        "amount": 110.0
+      },
+      {
+        "item_name": "Filter Coffee",
+        "price": 45.0,
+        "quantity": 4,
+        "amount": 180.0
+      }
+    ]
+  },
+  "graph_nodes": [
+    {
+      "id": 0,
+      "type": "merchant",
+      "label": "Saravana Bhavan",
+      "color": "purple"
+    },
+    {
+      "id": 1,
+      "type": "subtotal",
+      "label": "sub_total\n1170.00",
+      "color": "green"
+    },
+    {
+      "id": 2,
+      "type": "total",
+      "label": "grand_total\n1289.92",
+      "color": "green"
+    },
+    {
+      "id": 3,
+      "type": "item",
+      "label": "South Indian Meals\n\u00d72 = 360",
+      "color": "blue"
+    },
+    {
+      "id": 4,
+      "type": "item",
+      "label": "Ghee Roast Dosa\n\u00d71 = 110",
+      "color": "blue"
+    },
+    {
+      "id": 5,
+      "type": "item",
+      "label": "Filter Coffee\n\u00d74 = 180",
+      "color": "blue"
+    },
+    {
+      "id": 6,
+      "type": "tax",
+      "label": "CGST 2.5%\n30.71",
+      "color": "orange"
+    },
+    {
+      "id": 7,
+      "type": "tax",
+      "label": "SGST 2.5%\n30.71",
+      "color": "orange"
+    },
+    {
+      "id": 8,
+      "type": "tax",
+      "label": "Svc 5%\n58.50",
+      "color": "orange"
+    }
+  ],
+  "graph_edges": [
+    {
+      "src": 0,
+      "dst": 1,
+      "label": "charged_by"
+    },
+    {
+      "src": 3,
+      "dst": 1,
+      "label": "part_of"
+    },
+    {
+      "src": 4,
+      "dst": 1,
+      "label": "part_of"
+    },
+    {
+      "src": 5,
+      "dst": 1,
+      "label": "part_of"
+    },
+    {
+      "src": 1,
+      "dst": 6,
+      "label": "tax_base"
+    },
+    {
+      "src": 1,
+      "dst": 7,
+      "label": "tax_base"
+    },
+    {
+      "src": 1,
+      "dst": 8,
+      "label": "tax_base"
+    },
+    {
+      "src": 6,
+      "dst": 2,
+      "label": "sums_to"
+    },
+    {
+      "src": 7,
+      "dst": 2,
+      "label": "sums_to"
+    },
+    {
+      "src": 8,
+      "dst": 2,
+      "label": "sums_to"
+    },
+    {
+      "src": 1,
+      "dst": 2,
+      "label": "sums_to"
+    }
+  ],
+  "explainer_results": {
+    "price_qty_mismatch": {
+      "label": 1,
+      "n_nodes": 9,
+      "n_edges": 22,
+      "node_importance": [
+        0.19729402661323547,
+        0.06670951843261719,
+        0.09787756949663162,
+        0.24047210812568665,
+        0.23408639430999756,
+        0.2608511745929718,
+        0.2310411036014557,
+        0.08575871586799622,
+        0.08440965414047241
+      ],
+      "top_3_nodes": [
+        5,
+        3,
+        4
+      ],
+      "grand_total": 17283.46,
+      "n_items": 4,
+      "domain": "electronics"
+    },
+    "duplicate_line_item": {
+      "label": 2,
+      "n_nodes": 11,
+      "n_edges": 42,
+      "node_importance": [
+        0.2817625403404236,
+        0.06749574840068817,
+        0.12216264754533768,
+        0.4179632067680359,
+        0.4148266315460205,
+        0.32487261295318604,
+        0.40006324648857117,
+        0.37532538175582886,
+        0.421100378036499,
+        0.13612358272075653,
+        0.09264490008354187
+      ],
+      "top_3_nodes": [
+        8,
+        3,
+        4
+      ],
+      "grand_total": 89171.68,
+      "n_items": 6,
+      "domain": "electronics"
+    },
+    "discount_overflow": {
+      "label": 3,
+      "n_nodes": 10,
+      "n_edges": 31,
+      "node_importance": [
+        0.15521240234375,
+        0.03586287051439285,
+        0.049855127930641174,
+        0.20185242593288422,
+        0.20719745755195618,
+        0.20913755893707275,
+        0.20276260375976562,
+        0.20595905184745789,
+        0.0648878961801529,
+        0.07081359624862671
+      ],
+      "top_3_nodes": [
+        5,
+        4,
+        7
+      ],
+      "grand_total": 0.0,
+      "n_items": 5,
+      "domain": "movie_cafe"
+    },
+    "tax_miscalculation": {
+      "label": 4,
+      "n_nodes": 10,
+      "n_edges": 31,
+      "node_importance": [
+        0.1566261351108551,
+        0.050157107412815094,
+        0.086278036236763,
+        0.27552253007888794,
+        0.23190629482269287,
+        0.25531864166259766,
+        0.31454014778137207,
+        0.27402472496032715,
+        0.05991900712251663,
+        0.08515577018260956
+      ],
+      "top_3_nodes": [
+        6,
+        3,
+        7
+      ],
+      "grand_total": 656.26,
+      "n_items": 5,
+      "domain": "sweets_snacks"
+    },
+    "phantom_sku": {
+      "label": 5,
+      "n_nodes": 11,
+      "n_edges": 42,
+      "node_importance": [
+        0.2126598358154297,
+        0.05276452749967575,
+        0.07072421908378601,
+        0.39978504180908203,
+        0.3479248285293579,
+        0.3410624563694,
+        0.34795066714286804,
+        0.3445497751235962,
+        0.4018678665161133,
+        0.1096346378326416,
+        0.08998852968215942
+      ],
+      "top_3_nodes": [
+        8,
+        3,
+        6
+      ],
+      "grand_total": 2892.4,
+      "n_items": 6,
+      "domain": "grocery_supermarket"
+    }
+  }
+}

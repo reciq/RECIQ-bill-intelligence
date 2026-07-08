@@ -1,0 +1,17 @@
+{
+  "domain_counts": {
+    "grocery_supermarket": 925,
+    "restaurants": 868,
+    "textiles_apparel": 813,
+    "electronics": 778,
+    "pharmacy": 775,
+    "sweets_snacks": 760,
+    "fruit_vegetable": 739,
+    "fuel": 733,
+    "movie_cafe": 733
+  },
+  "total": 7124,
+  "n_train": 5699,
+  "n_dev": 712,
+  "n_test": 713
+}
