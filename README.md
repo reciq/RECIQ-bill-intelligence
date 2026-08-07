@@ -1,7 +1,7 @@
 <div align="center">
 
 # RECIQ
-
+ 
 **Schema-Constrained OCR-Free Invoice Intelligence for Tanglish Commercial Documents**
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
