@@ -46,7 +46,7 @@ RECIQ (**Re**ceipt / **In**voice **C**onstrained **IQ**) extracts structured JSO
 
 ## Architecture
 
-![RECIQ system architecture](docs/images/architecture.png)
+![RECIQ system architecture](images/architecture.png)
 
 *Figure 1 from the paper: invoice image → Qwen2-VL encoder → 174-schema-token-augmented decoder → grammar-constrained beam search → structured JSON → GNN anomaly detection / confidence head.*
 
@@ -62,7 +62,7 @@ RECIQ (**Re**ceipt / **In**voice **C**onstrained **IQ**) extracts structured JSO
 
 ## Example extraction
 
-![Sample Tanglish restaurant invoice](docs/images/sample_invoice.png)
+![Sample Tanglish restaurant invoice](images/sample_invoice.png)
 
 ```json
 {
