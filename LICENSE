@@ -1,0 +1,62 @@
+Copyright (c) 2026 Kruthikha Vishali K, Harishni A, R. Kanniga Devi
+
+All Rights Reserved.
+
+This repository and its contents — including but not limited to source
+code, scripts, trained model adapter weights, tokenizer configuration,
+schema definitions, evaluation data, figures, and documentation — are the
+property of the copyright holders named above.
+
+No permission is granted to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of this repository or any portion of its
+contents, in whole or in part, without the express prior written
+permission of the copyright holders.
+
+This repository is made available in connection with an academic
+manuscript currently in preparation. Reviewers and readers may view and
+reference the contents for the purpose of evaluating the associated
+manuscript. No other rights — including rights to reuse, redistribute,
+modify, or build derivative works — are granted by this notice.
+
+THE CONTENTS OF THIS REPOSITORY ARE PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT
+OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THIS REPOSITORY
+OR ITS USE.
+
+For licensing inquiries, please contact the corresponding author:
+R. Kanniga Devi (kannigadevi.r@vit.ac.in)
+
+--------------------------------------------------------------------------------
+THIRD-PARTY NOTICES
+--------------------------------------------------------------------------------
+
+Regardless of the terms above, the following third-party components remain
+governed by their own separate license terms and are not covered by this
+copyright notice:
+
+1. Base model — Qwen2-VL-7B-Instruct
+   Developed by Alibaba Cloud / the Qwen team, distributed under the
+   Apache License 2.0. See:
+   https://huggingface.co/Qwen/Qwen2-VL-7B-Instruct/blob/main/LICENSE
+   and https://www.apache.org/licenses/LICENSE-2.0
+
+2. Dataset generation — Gemini API (Gemini-1.5-flash)
+   The RECIQ training and evaluation dataset was synthetically generated
+   using Google's Gemini API. Use, redistribution, or modification of the
+   released dataset (including the sanitized evaluation subset in
+   sample_eval_set/) is subject to Google's applicable Generative AI Terms
+   of Service in effect at the time of generation and redistribution.
+   Review current terms before redistributing or building on this dataset.
+
+3. Any other third-party dependencies
+   Python packages and libraries used by this project (e.g. Transformers,
+   PEFT, PyTorch) retain their own respective licenses, as declared in
+   requirements.txt.
+
+This notice is provided for informational purposes to help downstream
+readers identify applicable third-party terms. It is not legal advice;
+consult the current, authoritative license text of each third-party
+component before relying on it.
