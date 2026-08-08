@@ -19,7 +19,7 @@ RECIQ (**Re**ceipt / **In**voice **C**onstrained **IQ**) extracts structured JSO
 
 ## Table of Contents
 
-- [Why this is hard](#why-this-is-hard)
+- [ Task Complexity](#why-this-is-hard)
 - [Architecture](#architecture)
 - [Features](#features)
 - [Example extraction](#example-extraction)
