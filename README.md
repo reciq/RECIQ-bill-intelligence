@@ -2,7 +2,7 @@
 
 # RECIQ
  
-**Schema-Constrained OCR-Free Invoice Intelligence for Tanglish Commercial Documents**
+**Schema-Constrained OCR-Free Invoice Intelligence for Tanglish Commercial Documents** 
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![Transformers](https://img.shields.io/badge/🤗%20Transformers-PEFT%2FLoRA-yellow)
